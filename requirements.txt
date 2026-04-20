@@ -1,0 +1,21 @@
+# NanoLLM requirements
+# Core
+torch>=2.0.0
+numpy>=1.24.0
+tiktoken>=0.5.0
+
+# Embeddings / RAG
+sentence-transformers>=2.2.0   # for EmbeddingModel
+pypdf>=3.0.0                   # optional: PDF ingestion
+
+# Fine-tuning
+# bitsandbytes>=0.41.0         # optional: INT8 / INT4 quantisation
+
+# Pretrained weights loader
+transformers>=4.35.0           # optional: NanoLLM.from_pretrained()
+
+# Serving
+flask>=3.0.0                   # optional: OpenAI-compatible API server
+
+# Dev / eval
+pytest>=7.0.0
